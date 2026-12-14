@@ -19,6 +19,7 @@
   h1{font-size:42px;margin:0} h2{margin-top:0} .muted{color:var(--muted)} .todo{color:#b45309;background:#fff7ed;border:1px dashed #fdba74;border-radius:10px;padding:2px 8px}
   .skill{margin:18px 0}.skill-head{display:flex;justify-content:space-between}.bar{height:12px;background:#e8ecf7;border-radius:99px;overflow:hidden}
   .fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:99px;transition:width .6s ease}
+  .tags{display:flex;flex-wrap:wrap;gap:12px}.tag{background:#eef2ff;color:var(--accent);border:1px solid var(--line);border-radius:99px;padding:8px 16px;font-weight:700;transition:transform .2s ease}.tag:hover{transform:translateY(-3px)}
   .timeline{border-left:3px solid var(--line);padding-left:24px}.timeline article{position:relative;margin:24px 0}
   .timeline article::before{content:"";position:absolute;left:-33px;top:8px;width:15px;height:15px;border-radius:50%;background:var(--accent)}
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
@@ -44,11 +45,14 @@
 </section>
 
 <section id="skills"><h2>Skills</h2>
-  <!-- A 版：進度條。B 版標籤雲將在 feature/skills-tags 分支實作 -->
-  <div class="skill"><div class="skill-head"><span>英語溝通與教學（中級英檢通過）</span><span>80%</span></div><div class="bar"><div class="fill" style="width:80%"></div></div></div>
-  <div class="skill"><div class="skill-head"><span>醫務管理基礎（醫管師檢定通過）</span><span>70%</span></div><div class="bar"><div class="fill" style="width:70%"></div></div></div>
-  <div class="skill"><div class="skill-head"><span>Java 程式設計（物件導向）</span><span>25%</span></div><div class="bar"><div class="fill" style="width:25%"></div></div></div>
-  <div class="skill"><div class="skill-head"><span>HTML / CSS 與 Git / GitHub</span><span>20%</span></div><div class="bar"><div class="fill" style="width:20%"></div></div></div>
+  <p class="muted">以標籤雲呈現技能關鍵字。</p>
+  <div class="tags">
+    <span class="tag">英語溝通與教學</span>
+    <span class="tag">醫務管理基礎</span>
+    <span class="tag">Java 程式設計</span>
+    <span class="tag">HTML / CSS</span>
+    <span class="tag">Git / GitHub</span>
+  </div>
 </section>
 
 <section id="experience"><h2>Experience</h2><div class="timeline">
