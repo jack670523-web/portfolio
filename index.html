@@ -15,7 +15,7 @@
   main{max-width:1000px;margin:auto;padding:28px 20px 64px}
   section{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px;margin:22px 0;box-shadow:0 8px 28px rgba(31,45,90,.06)}
   .hero{display:grid;grid-template-columns:180px 1fr;gap:32px;align-items:center;background:linear-gradient(135deg,#eef2ff,#f5efff)}
-  .avatar{width:180px;height:180px;border-radius:50%;display:grid;place-items:center;font-size:64px;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+  .avatar{width:180px;height:180px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 10px 28px rgba(31,45,90,.18)}
   h1{font-size:42px;margin:0} h2{margin-top:0} .muted{color:var(--muted)} .todo{color:#b45309;background:#fff7ed;border:1px dashed #fdba74;border-radius:10px;padding:2px 8px}
   .skill{margin:18px 0}.skill-head{display:flex;justify-content:space-between}.bar{height:12px;background:#e8ecf7;border-radius:99px;overflow:hidden}
   .fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:99px;transition:width .6s ease}
@@ -37,7 +37,7 @@
 </div></nav></header>
 <main>
 <section class="hero" id="about">
-  <div class="avatar" aria-label="示意頭像">袁</div>
+  <img class="avatar" src="profile.jpg" alt="袁真誠的照片">
   <div><h1>袁真誠</h1>
   <p>輔仁大學 醫學資訊與創新應用學士學位學程 一年級</p>
   <p class="muted">結合醫學資訊、語言教學與程式設計，喜歡把複雜的知識整理成別人聽得懂的內容，也正在學習用科技改善醫療與教育。</p></div>
